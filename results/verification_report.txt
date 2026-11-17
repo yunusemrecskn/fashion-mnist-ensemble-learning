@@ -1,0 +1,28 @@
+﻿1) completeness and validity
+  PASS  30 ensemble members found (5 repeats x 2 settings x 3 members = 30)
+  PASS  5 wide single models found (expected 5)
+  PASS  every probability file has shape 10,000 x 10
+  PASS  every probability row sums to 1
+2) test labels
+  PASS  saved labels equal the official test labels
+3) recomputation from raw probabilities
+  PASS  test accuracy of all 35 models matches their run logs
+  PASS  ensemble, single-model and disagreement values match tables/per_repeat_results.csv
+  PASS  seed: ensemble accuracy 92.69 ± 0.15 % matches summary.json
+  PASS  seed: single-model accuracy 92.05 % matches summary.json
+  PASS  seed: disagreement 5.25 % matches summary.json
+  PASS  bootstrap: ensemble accuracy 92.32 ± 0.17 % matches summary.json
+  PASS  bootstrap: single-model accuracy 91.37 % matches summary.json
+  PASS  bootstrap: disagreement 6.57 % matches summary.json
+  PASS  disagreement-gain correlation r = 0.866 matches summary.json
+  PASS  wide single model accuracy 92.44 % matches summary.json
+4) bootstrap samples
+  PASS  regenerated bootstrap samples reproduce the logged unique-image fractions (15/15)
+  PASS  mean unique-image fraction 63.18 % is close to the theoretical 1 - 1/e = 63.21 %
+5) reproducibility: retraining from scratch with the saved seeds
+  PASS  seed_r0_m0: retrained model gives identical predictions (largest probability difference 0.0e+00)
+  PASS  bootstrap_r0_m0: retrained model gives identical predictions (largest probability difference 0.0e+00)
+6) comparison with an earlier run folder
+  PASS  30/30 models have bit-identical test probabilities in C:\Users\hp\dl_ensemble_yedek_17kasim\results
+
+ALL CHECKS PASSED

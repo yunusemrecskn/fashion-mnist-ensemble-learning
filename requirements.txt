@@ -1,0 +1,5 @@
+torch>=2.9
+torchvision>=0.24
+numpy
+scipy
+matplotlib

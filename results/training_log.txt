@@ -1,0 +1,598 @@
+﻿device: cuda (NVIDIA GeForce RTX 3050 Ti Laptop GPU)
+training images 54000   validation images 6000   test images 10000
+[1/35] seed_r0_m0
+  epoch  1  loss 0.5855  train acc 0.7861  val acc 0.8785
+  epoch  2  loss 0.3761  train acc 0.8671  val acc 0.8928
+  epoch  3  loss 0.3215  train acc 0.8852  val acc 0.9087
+  epoch  4  loss 0.2878  train acc 0.8985  val acc 0.9085
+  epoch  5  loss 0.2637  train acc 0.9071  val acc 0.9153
+  epoch  6  loss 0.2486  train acc 0.9099  val acc 0.9183
+  epoch  7  loss 0.2284  train acc 0.9172  val acc 0.9220
+  epoch  8  loss 0.2149  train acc 0.9223  val acc 0.9240
+  epoch  9  loss 0.1979  train acc 0.9273  val acc 0.9258
+  epoch 10  loss 0.1861  train acc 0.9304  val acc 0.9240
+  epoch 11  loss 0.1774  train acc 0.9336  val acc 0.9263
+  epoch 12  loss 0.1667  train acc 0.9374  val acc 0.9272
+  epoch 13  loss 0.1576  train acc 0.9407  val acc 0.9287
+  epoch 14  loss 0.1485  train acc 0.9444  val acc 0.9263
+  epoch 15  loss 0.1393  train acc 0.9473  val acc 0.9270
+   -> best validation accuracy 0.9287 (epoch 13)   test accuracy 0.9234   time 25.7 s
+[2/35] seed_r0_m1
+  epoch  1  loss 0.5824  train acc 0.7919  val acc 0.8753
+  epoch  2  loss 0.3820  train acc 0.8631  val acc 0.8942
+  epoch  3  loss 0.3221  train acc 0.8851  val acc 0.9058
+  epoch  4  loss 0.2908  train acc 0.8964  val acc 0.9095
+  epoch  5  loss 0.2659  train acc 0.9041  val acc 0.9162
+  epoch  6  loss 0.2481  train acc 0.9105  val acc 0.9190
+  epoch  7  loss 0.2287  train acc 0.9177  val acc 0.9247
+  epoch  8  loss 0.2150  train acc 0.9217  val acc 0.9295
+  epoch  9  loss 0.2027  train acc 0.9263  val acc 0.9285
+  epoch 10  loss 0.1909  train acc 0.9293  val acc 0.9295
+  epoch 11  loss 0.1839  train acc 0.9316  val acc 0.9305
+  epoch 12  loss 0.1726  train acc 0.9350  val acc 0.9288
+  epoch 13  loss 0.1649  train acc 0.9381  val acc 0.9297
+  epoch 14  loss 0.1542  train acc 0.9411  val acc 0.9320
+  epoch 15  loss 0.1467  train acc 0.9441  val acc 0.9337
+   -> best validation accuracy 0.9337 (epoch 15)   test accuracy 0.9214   time 25.5 s
+[3/35] seed_r0_m2
+  epoch  1  loss 0.5784  train acc 0.7932  val acc 0.8753
+  epoch  2  loss 0.3787  train acc 0.8633  val acc 0.8957
+  epoch  3  loss 0.3271  train acc 0.8827  val acc 0.9025
+  epoch  4  loss 0.2964  train acc 0.8936  val acc 0.9088
+  epoch  5  loss 0.2717  train acc 0.9015  val acc 0.9102
+  epoch  6  loss 0.2513  train acc 0.9085  val acc 0.9142
+  epoch  7  loss 0.2359  train acc 0.9132  val acc 0.9187
+  epoch  8  loss 0.2157  train acc 0.9205  val acc 0.9202
+  epoch  9  loss 0.2082  train acc 0.9227  val acc 0.9242
+  epoch 10  loss 0.1931  train acc 0.9286  val acc 0.9263
+  epoch 11  loss 0.1860  train acc 0.9303  val acc 0.9295
+  epoch 12  loss 0.1739  train acc 0.9352  val acc 0.9265
+  epoch 13  loss 0.1644  train acc 0.9390  val acc 0.9288
+  epoch 14  loss 0.1588  train acc 0.9406  val acc 0.9212
+  epoch 15  loss 0.1485  train acc 0.9439  val acc 0.9317
+   -> best validation accuracy 0.9317 (epoch 15)   test accuracy 0.9191   time 25.6 s
+[4/35] bootstrap_r0_m0
+  epoch  1  loss 0.5727  train acc 0.7949  val acc 0.8783
+  epoch  2  loss 0.3591  train acc 0.8737  val acc 0.8945
+  epoch  3  loss 0.3016  train acc 0.8935  val acc 0.9018
+  epoch  4  loss 0.2652  train acc 0.9061  val acc 0.9115
+  epoch  5  loss 0.2297  train acc 0.9189  val acc 0.9125
+  epoch  6  loss 0.2092  train acc 0.9238  val acc 0.9128
+  epoch  7  loss 0.1905  train acc 0.9313  val acc 0.9163
+  epoch  8  loss 0.1724  train acc 0.9383  val acc 0.9153
+  epoch  9  loss 0.1551  train acc 0.9440  val acc 0.9172
+  epoch 10  loss 0.1424  train acc 0.9489  val acc 0.9200
+  epoch 11  loss 0.1287  train acc 0.9529  val acc 0.9197
+  epoch 12  loss 0.1184  train acc 0.9572  val acc 0.9223
+  epoch 13  loss 0.1108  train acc 0.9591  val acc 0.9213
+  epoch 14  loss 0.1002  train acc 0.9634  val acc 0.9248
+  epoch 15  loss 0.0924  train acc 0.9654  val acc 0.9210
+   -> best validation accuracy 0.9248 (epoch 14)   test accuracy 0.9172   time 25.6 s
+[5/35] bootstrap_r0_m1
+  epoch  1  loss 0.5764  train acc 0.7926  val acc 0.8725
+  epoch  2  loss 0.3732  train acc 0.8638  val acc 0.8793
+  epoch  3  loss 0.3124  train acc 0.8864  val acc 0.8973
+  epoch  4  loss 0.2734  train acc 0.9015  val acc 0.9055
+  epoch  5  loss 0.2424  train acc 0.9111  val acc 0.9133
+  epoch  6  loss 0.2195  train acc 0.9188  val acc 0.9082
+  epoch  7  loss 0.1979  train acc 0.9274  val acc 0.9157
+  epoch  8  loss 0.1831  train acc 0.9321  val acc 0.9172
+  epoch  9  loss 0.1655  train acc 0.9379  val acc 0.9195
+  epoch 10  loss 0.1531  train acc 0.9416  val acc 0.9160
+  epoch 11  loss 0.1408  train acc 0.9474  val acc 0.9178
+  epoch 12  loss 0.1293  train acc 0.9515  val acc 0.9183
+  epoch 13  loss 0.1195  train acc 0.9554  val acc 0.9198
+  epoch 14  loss 0.1121  train acc 0.9571  val acc 0.9213
+  epoch 15  loss 0.1032  train acc 0.9607  val acc 0.9188
+   -> best validation accuracy 0.9213 (epoch 14)   test accuracy 0.9118   time 26.5 s
+[6/35] bootstrap_r0_m2
+  epoch  1  loss 0.5661  train acc 0.7950  val acc 0.8710
+  epoch  2  loss 0.3608  train acc 0.8700  val acc 0.8895
+  epoch  3  loss 0.3015  train acc 0.8924  val acc 0.8990
+  epoch  4  loss 0.2636  train acc 0.9042  val acc 0.9075
+  epoch  5  loss 0.2361  train acc 0.9154  val acc 0.9113
+  epoch  6  loss 0.2104  train acc 0.9243  val acc 0.9118
+  epoch  7  loss 0.1899  train acc 0.9309  val acc 0.9097
+  epoch  8  loss 0.1759  train acc 0.9355  val acc 0.9193
+  epoch  9  loss 0.1602  train acc 0.9395  val acc 0.9192
+  epoch 10  loss 0.1433  train acc 0.9463  val acc 0.9205
+  epoch 11  loss 0.1312  train acc 0.9529  val acc 0.9218
+  epoch 12  loss 0.1245  train acc 0.9536  val acc 0.9215
+  epoch 13  loss 0.1146  train acc 0.9576  val acc 0.9212
+  epoch 14  loss 0.1023  train acc 0.9620  val acc 0.9225
+  epoch 15  loss 0.0977  train acc 0.9642  val acc 0.9215
+   -> best validation accuracy 0.9225 (epoch 14)   test accuracy 0.9103   time 26.7 s
+[7/35] wide_single_r0_m0
+  epoch  1  loss 0.5078  train acc 0.8144  val acc 0.8818
+  epoch  2  loss 0.3224  train acc 0.8816  val acc 0.8993
+  epoch  3  loss 0.2715  train acc 0.9011  val acc 0.9155
+  epoch  4  loss 0.2363  train acc 0.9125  val acc 0.9132
+  epoch  5  loss 0.2129  train acc 0.9200  val acc 0.9205
+  epoch  6  loss 0.1929  train acc 0.9274  val acc 0.9250
+  epoch  7  loss 0.1784  train acc 0.9335  val acc 0.9240
+  epoch  8  loss 0.1602  train acc 0.9395  val acc 0.9282
+  epoch  9  loss 0.1443  train acc 0.9459  val acc 0.9285
+  epoch 10  loss 0.1335  train acc 0.9504  val acc 0.9248
+  epoch 11  loss 0.1230  train acc 0.9531  val acc 0.9297
+  epoch 12  loss 0.1106  train acc 0.9589  val acc 0.9308
+  epoch 13  loss 0.1025  train acc 0.9617  val acc 0.9255
+  epoch 14  loss 0.0929  train acc 0.9647  val acc 0.9330
+  epoch 15  loss 0.0852  train acc 0.9681  val acc 0.9310
+   -> best validation accuracy 0.9330 (epoch 14)   test accuracy 0.9240   time 29.8 s
+[8/35] seed_r1_m0
+  epoch  1  loss 0.5781  train acc 0.7934  val acc 0.8700
+  epoch  2  loss 0.3765  train acc 0.8669  val acc 0.8940
+  epoch  3  loss 0.3261  train acc 0.8839  val acc 0.9025
+  epoch  4  loss 0.2904  train acc 0.8959  val acc 0.9047
+  epoch  5  loss 0.2668  train acc 0.9035  val acc 0.9057
+  epoch  6  loss 0.2477  train acc 0.9106  val acc 0.9203
+  epoch  7  loss 0.2292  train acc 0.9162  val acc 0.9170
+  epoch  8  loss 0.2145  train acc 0.9209  val acc 0.9142
+  epoch  9  loss 0.2028  train acc 0.9251  val acc 0.9257
+  epoch 10  loss 0.1940  train acc 0.9291  val acc 0.9235
+  epoch 11  loss 0.1823  train acc 0.9315  val acc 0.9177
+  epoch 12  loss 0.1692  train acc 0.9366  val acc 0.9237
+  epoch 13  loss 0.1625  train acc 0.9394  val acc 0.9257
+  epoch 14  loss 0.1523  train acc 0.9427  val acc 0.9273
+  epoch 15  loss 0.1448  train acc 0.9450  val acc 0.9275
+   -> best validation accuracy 0.9275 (epoch 15)   test accuracy 0.9216   time 29.9 s
+[9/35] seed_r1_m1
+  epoch  1  loss 0.5834  train acc 0.7902  val acc 0.8637
+  epoch  2  loss 0.3819  train acc 0.8646  val acc 0.8942
+  epoch  3  loss 0.3271  train acc 0.8834  val acc 0.9038
+  epoch  4  loss 0.2960  train acc 0.8945  val acc 0.9073
+  epoch  5  loss 0.2678  train acc 0.9037  val acc 0.9143
+  epoch  6  loss 0.2484  train acc 0.9110  val acc 0.9142
+  epoch  7  loss 0.2332  train acc 0.9147  val acc 0.9240
+  epoch  8  loss 0.2174  train acc 0.9206  val acc 0.9238
+  epoch  9  loss 0.2056  train acc 0.9245  val acc 0.9193
+  epoch 10  loss 0.1939  train acc 0.9290  val acc 0.9267
+  epoch 11  loss 0.1832  train acc 0.9325  val acc 0.9240
+  epoch 12  loss 0.1722  train acc 0.9365  val acc 0.9307
+  epoch 13  loss 0.1642  train acc 0.9380  val acc 0.9272
+  epoch 14  loss 0.1566  train acc 0.9418  val acc 0.9253
+  epoch 15  loss 0.1479  train acc 0.9442  val acc 0.9293
+   -> best validation accuracy 0.9307 (epoch 12)   test accuracy 0.9193   time 28.3 s
+[10/35] seed_r1_m2
+  epoch  1  loss 0.5721  train acc 0.7937  val acc 0.8703
+  epoch  2  loss 0.3706  train acc 0.8681  val acc 0.8905
+  epoch  3  loss 0.3163  train acc 0.8843  val acc 0.9035
+  epoch  4  loss 0.2832  train acc 0.8994  val acc 0.9125
+  epoch  5  loss 0.2590  train acc 0.9080  val acc 0.9152
+  epoch  6  loss 0.2381  train acc 0.9138  val acc 0.9058
+  epoch  7  loss 0.2267  train acc 0.9180  val acc 0.9230
+  epoch  8  loss 0.2105  train acc 0.9245  val acc 0.9220
+  epoch  9  loss 0.1976  train acc 0.9275  val acc 0.9237
+  epoch 10  loss 0.1853  train acc 0.9325  val acc 0.9272
+  epoch 11  loss 0.1747  train acc 0.9348  val acc 0.9243
+  epoch 12  loss 0.1629  train acc 0.9399  val acc 0.9303
+  epoch 13  loss 0.1571  train acc 0.9411  val acc 0.9293
+  epoch 14  loss 0.1459  train acc 0.9450  val acc 0.9282
+  epoch 15  loss 0.1373  train acc 0.9475  val acc 0.9282
+   -> best validation accuracy 0.9303 (epoch 12)   test accuracy 0.9225   time 27.4 s
+[11/35] bootstrap_r1_m0
+  epoch  1  loss 0.5716  train acc 0.7952  val acc 0.8687
+  epoch  2  loss 0.3691  train acc 0.8669  val acc 0.8928
+  epoch  3  loss 0.3134  train acc 0.8868  val acc 0.8997
+  epoch  4  loss 0.2764  train acc 0.9010  val acc 0.9068
+  epoch  5  loss 0.2461  train acc 0.9101  val acc 0.9082
+  epoch  6  loss 0.2223  train acc 0.9189  val acc 0.9087
+  epoch  7  loss 0.1994  train acc 0.9262  val acc 0.9115
+  epoch  8  loss 0.1827  train acc 0.9328  val acc 0.9147
+  epoch  9  loss 0.1690  train acc 0.9378  val acc 0.9198
+  epoch 10  loss 0.1578  train acc 0.9426  val acc 0.9150
+  epoch 11  loss 0.1420  train acc 0.9466  val acc 0.9195
+  epoch 12  loss 0.1294  train acc 0.9521  val acc 0.9207
+  epoch 13  loss 0.1200  train acc 0.9549  val acc 0.9173
+  epoch 14  loss 0.1137  train acc 0.9567  val acc 0.9183
+  epoch 15  loss 0.1053  train acc 0.9601  val acc 0.9153
+   -> best validation accuracy 0.9207 (epoch 12)   test accuracy 0.9126   time 27.8 s
+[12/35] bootstrap_r1_m1
+  epoch  1  loss 0.5609  train acc 0.7990  val acc 0.8753
+  epoch  2  loss 0.3576  train acc 0.8696  val acc 0.8940
+  epoch  3  loss 0.3031  train acc 0.8902  val acc 0.9058
+  epoch  4  loss 0.2652  train acc 0.9032  val acc 0.9073
+  epoch  5  loss 0.2372  train acc 0.9127  val acc 0.9140
+  epoch  6  loss 0.2132  train acc 0.9227  val acc 0.9133
+  epoch  7  loss 0.1939  train acc 0.9295  val acc 0.9182
+  epoch  8  loss 0.1729  train acc 0.9368  val acc 0.9137
+  epoch  9  loss 0.1605  train acc 0.9413  val acc 0.9188
+  epoch 10  loss 0.1441  train acc 0.9474  val acc 0.9182
+  epoch 11  loss 0.1342  train acc 0.9500  val acc 0.9215
+  epoch 12  loss 0.1243  train acc 0.9541  val acc 0.9172
+  epoch 13  loss 0.1132  train acc 0.9576  val acc 0.9143
+  epoch 14  loss 0.1073  train acc 0.9595  val acc 0.9135
+  epoch 15  loss 0.0990  train acc 0.9633  val acc 0.9102
+   -> best validation accuracy 0.9215 (epoch 11)   test accuracy 0.9087   time 27.4 s
+[13/35] bootstrap_r1_m2
+  epoch  1  loss 0.5623  train acc 0.7967  val acc 0.8717
+  epoch  2  loss 0.3600  train acc 0.8695  val acc 0.8870
+  epoch  3  loss 0.2994  train acc 0.8893  val acc 0.8980
+  epoch  4  loss 0.2630  train acc 0.9043  val acc 0.9065
+  epoch  5  loss 0.2369  train acc 0.9123  val acc 0.9153
+  epoch  6  loss 0.2091  train acc 0.9234  val acc 0.9158
+  epoch  7  loss 0.1869  train acc 0.9312  val acc 0.9192
+  epoch  8  loss 0.1677  train acc 0.9378  val acc 0.9182
+  epoch  9  loss 0.1559  train acc 0.9423  val acc 0.9147
+  epoch 10  loss 0.1384  train acc 0.9491  val acc 0.9180
+  epoch 11  loss 0.1304  train acc 0.9512  val acc 0.9227
+  epoch 12  loss 0.1172  train acc 0.9558  val acc 0.9243
+  epoch 13  loss 0.1089  train acc 0.9596  val acc 0.9198
+  epoch 14  loss 0.0963  train acc 0.9642  val acc 0.9253
+  epoch 15  loss 0.0922  train acc 0.9652  val acc 0.9183
+   -> best validation accuracy 0.9253 (epoch 14)   test accuracy 0.9119   time 27.2 s
+[14/35] wide_single_r1_m0
+  epoch  1  loss 0.4899  train acc 0.8214  val acc 0.8822
+  epoch  2  loss 0.3162  train acc 0.8853  val acc 0.9003
+  epoch  3  loss 0.2705  train acc 0.9014  val acc 0.9082
+  epoch  4  loss 0.2404  train acc 0.9109  val acc 0.9103
+  epoch  5  loss 0.2166  train acc 0.9201  val acc 0.9092
+  epoch  6  loss 0.1988  train acc 0.9259  val acc 0.9232
+  epoch  7  loss 0.1787  train acc 0.9334  val acc 0.9228
+  epoch  8  loss 0.1647  train acc 0.9394  val acc 0.9205
+  epoch  9  loss 0.1515  train acc 0.9440  val acc 0.9248
+  epoch 10  loss 0.1370  train acc 0.9491  val acc 0.9238
+  epoch 11  loss 0.1249  train acc 0.9534  val acc 0.9225
+  epoch 12  loss 0.1151  train acc 0.9562  val acc 0.9302
+  epoch 13  loss 0.1024  train acc 0.9612  val acc 0.9300
+  epoch 14  loss 0.0949  train acc 0.9643  val acc 0.9288
+  epoch 15  loss 0.0876  train acc 0.9667  val acc 0.9317
+   -> best validation accuracy 0.9317 (epoch 15)   test accuracy 0.9259   time 30.6 s
+[15/35] seed_r2_m0
+  epoch  1  loss 0.5908  train acc 0.7877  val acc 0.8653
+  epoch  2  loss 0.3845  train acc 0.8616  val acc 0.8877
+  epoch  3  loss 0.3309  train acc 0.8812  val acc 0.9008
+  epoch  4  loss 0.2961  train acc 0.8947  val acc 0.9062
+  epoch  5  loss 0.2748  train acc 0.9017  val acc 0.9092
+  epoch  6  loss 0.2516  train acc 0.9084  val acc 0.9178
+  epoch  7  loss 0.2354  train acc 0.9146  val acc 0.9147
+  epoch  8  loss 0.2221  train acc 0.9201  val acc 0.9223
+  epoch  9  loss 0.2069  train acc 0.9239  val acc 0.9240
+  epoch 10  loss 0.1979  train acc 0.9270  val acc 0.9258
+  epoch 11  loss 0.1855  train acc 0.9314  val acc 0.9272
+  epoch 12  loss 0.1738  train acc 0.9354  val acc 0.9277
+  epoch 13  loss 0.1670  train acc 0.9386  val acc 0.9285
+  epoch 14  loss 0.1584  train acc 0.9405  val acc 0.9282
+  epoch 15  loss 0.1479  train acc 0.9448  val acc 0.9262
+   -> best validation accuracy 0.9285 (epoch 13)   test accuracy 0.9170   time 26.9 s
+[16/35] seed_r2_m1
+  epoch  1  loss 0.5749  train acc 0.7934  val acc 0.8658
+  epoch  2  loss 0.3786  train acc 0.8639  val acc 0.8887
+  epoch  3  loss 0.3221  train acc 0.8844  val acc 0.9032
+  epoch  4  loss 0.2908  train acc 0.8947  val acc 0.9100
+  epoch  5  loss 0.2674  train acc 0.9030  val acc 0.9135
+  epoch  6  loss 0.2474  train acc 0.9103  val acc 0.9148
+  epoch  7  loss 0.2278  train acc 0.9166  val acc 0.9227
+  epoch  8  loss 0.2148  train acc 0.9207  val acc 0.9203
+  epoch  9  loss 0.2042  train acc 0.9241  val acc 0.9197
+  epoch 10  loss 0.1907  train acc 0.9298  val acc 0.9235
+  epoch 11  loss 0.1767  train acc 0.9337  val acc 0.9273
+  epoch 12  loss 0.1718  train acc 0.9359  val acc 0.9265
+  epoch 13  loss 0.1604  train acc 0.9394  val acc 0.9303
+  epoch 14  loss 0.1518  train acc 0.9424  val acc 0.9285
+  epoch 15  loss 0.1435  train acc 0.9473  val acc 0.9310
+   -> best validation accuracy 0.9310 (epoch 15)   test accuracy 0.9196   time 27.2 s
+[17/35] seed_r2_m2
+  epoch  1  loss 0.5718  train acc 0.7945  val acc 0.8693
+  epoch  2  loss 0.3696  train acc 0.8669  val acc 0.8970
+  epoch  3  loss 0.3175  train acc 0.8863  val acc 0.8938
+  epoch  4  loss 0.2876  train acc 0.8972  val acc 0.9142
+  epoch  5  loss 0.2594  train acc 0.9061  val acc 0.9200
+  epoch  6  loss 0.2399  train acc 0.9135  val acc 0.9220
+  epoch  7  loss 0.2247  train acc 0.9175  val acc 0.9197
+  epoch  8  loss 0.2108  train acc 0.9235  val acc 0.9243
+  epoch  9  loss 0.1977  train acc 0.9277  val acc 0.9227
+  epoch 10  loss 0.1837  train acc 0.9330  val acc 0.9257
+  epoch 11  loss 0.1737  train acc 0.9353  val acc 0.9302
+  epoch 12  loss 0.1642  train acc 0.9385  val acc 0.9237
+  epoch 13  loss 0.1552  train acc 0.9415  val acc 0.9327
+  epoch 14  loss 0.1463  train acc 0.9450  val acc 0.9275
+  epoch 15  loss 0.1390  train acc 0.9467  val acc 0.9332
+   -> best validation accuracy 0.9332 (epoch 15)   test accuracy 0.9215   time 26.0 s
+[18/35] bootstrap_r2_m0
+  epoch  1  loss 0.5983  train acc 0.7836  val acc 0.8665
+  epoch  2  loss 0.3877  train acc 0.8593  val acc 0.8833
+  epoch  3  loss 0.3244  train acc 0.8826  val acc 0.8973
+  epoch  4  loss 0.2838  train acc 0.8963  val acc 0.9043
+  epoch  5  loss 0.2546  train acc 0.9066  val acc 0.9085
+  epoch  6  loss 0.2297  train acc 0.9164  val acc 0.9125
+  epoch  7  loss 0.2076  train acc 0.9246  val acc 0.9155
+  epoch  8  loss 0.1904  train acc 0.9304  val acc 0.9152
+  epoch  9  loss 0.1768  train acc 0.9360  val acc 0.9163
+  epoch 10  loss 0.1606  train acc 0.9403  val acc 0.9187
+  epoch 11  loss 0.1525  train acc 0.9440  val acc 0.9190
+  epoch 12  loss 0.1346  train acc 0.9503  val acc 0.9185
+  epoch 13  loss 0.1291  train acc 0.9515  val acc 0.9233
+  epoch 14  loss 0.1192  train acc 0.9555  val acc 0.9238
+  epoch 15  loss 0.1101  train acc 0.9583  val acc 0.9188
+   -> best validation accuracy 0.9238 (epoch 14)   test accuracy 0.9166   time 26.6 s
+[19/35] bootstrap_r2_m1
+  epoch  1  loss 0.5612  train acc 0.7992  val acc 0.8767
+  epoch  2  loss 0.3622  train acc 0.8712  val acc 0.8855
+  epoch  3  loss 0.3022  train acc 0.8911  val acc 0.8950
+  epoch  4  loss 0.2654  train acc 0.9035  val acc 0.9060
+  epoch  5  loss 0.2380  train acc 0.9148  val acc 0.9148
+  epoch  6  loss 0.2122  train acc 0.9210  val acc 0.9158
+  epoch  7  loss 0.1899  train acc 0.9302  val acc 0.9165
+  epoch  8  loss 0.1731  train acc 0.9358  val acc 0.9182
+  epoch  9  loss 0.1576  train acc 0.9421  val acc 0.9218
+  epoch 10  loss 0.1428  train acc 0.9473  val acc 0.9232
+  epoch 11  loss 0.1293  train acc 0.9511  val acc 0.9215
+  epoch 12  loss 0.1206  train acc 0.9555  val acc 0.9235
+  epoch 13  loss 0.1137  train acc 0.9575  val acc 0.9227
+  epoch 14  loss 0.1031  train acc 0.9605  val acc 0.9253
+  epoch 15  loss 0.0978  train acc 0.9649  val acc 0.9245
+   -> best validation accuracy 0.9253 (epoch 14)   test accuracy 0.9165   time 26.9 s
+[20/35] bootstrap_r2_m2
+  epoch  1  loss 0.5725  train acc 0.7954  val acc 0.8745
+  epoch  2  loss 0.3665  train acc 0.8689  val acc 0.8918
+  epoch  3  loss 0.3057  train acc 0.8888  val acc 0.9038
+  epoch  4  loss 0.2678  train acc 0.9047  val acc 0.9048
+  epoch  5  loss 0.2383  train acc 0.9140  val acc 0.9075
+  epoch  6  loss 0.2164  train acc 0.9213  val acc 0.9115
+  epoch  7  loss 0.1965  train acc 0.9285  val acc 0.9162
+  epoch  8  loss 0.1763  train acc 0.9351  val acc 0.9132
+  epoch  9  loss 0.1616  train acc 0.9406  val acc 0.9187
+  epoch 10  loss 0.1499  train acc 0.9445  val acc 0.9170
+  epoch 11  loss 0.1378  train acc 0.9486  val acc 0.9197
+  epoch 12  loss 0.1258  train acc 0.9533  val acc 0.9225
+  epoch 13  loss 0.1151  train acc 0.9580  val acc 0.9247
+  epoch 14  loss 0.1073  train acc 0.9595  val acc 0.9218
+  epoch 15  loss 0.1024  train acc 0.9616  val acc 0.9203
+   -> best validation accuracy 0.9247 (epoch 13)   test accuracy 0.9126   time 37.0 s
+[21/35] wide_single_r2_m0
+  epoch  1  loss 0.4983  train acc 0.8198  val acc 0.8805
+  epoch  2  loss 0.3181  train acc 0.8855  val acc 0.8950
+  epoch  3  loss 0.2716  train acc 0.9007  val acc 0.9083
+  epoch  4  loss 0.2383  train acc 0.9136  val acc 0.9105
+  epoch  5  loss 0.2133  train acc 0.9208  val acc 0.9193
+  epoch  6  loss 0.1952  train acc 0.9273  val acc 0.9210
+  epoch  7  loss 0.1797  train acc 0.9331  val acc 0.9197
+  epoch  8  loss 0.1618  train acc 0.9401  val acc 0.9262
+  epoch  9  loss 0.1469  train acc 0.9450  val acc 0.9260
+  epoch 10  loss 0.1346  train acc 0.9497  val acc 0.9303
+  epoch 11  loss 0.1210  train acc 0.9564  val acc 0.9248
+  epoch 12  loss 0.1119  train acc 0.9580  val acc 0.9293
+  epoch 13  loss 0.1022  train acc 0.9613  val acc 0.9305
+  epoch 14  loss 0.0927  train acc 0.9653  val acc 0.9313
+  epoch 15  loss 0.0855  train acc 0.9672  val acc 0.9300
+   -> best validation accuracy 0.9313 (epoch 14)   test accuracy 0.9234   time 49.8 s
+[22/35] seed_r3_m0
+  epoch  1  loss 0.5529  train acc 0.8008  val acc 0.8750
+  epoch  2  loss 0.3571  train acc 0.8719  val acc 0.8937
+  epoch  3  loss 0.3051  train acc 0.8908  val acc 0.9000
+  epoch  4  loss 0.2753  train acc 0.8997  val acc 0.9110
+  epoch  5  loss 0.2514  train acc 0.9097  val acc 0.9220
+  epoch  6  loss 0.2296  train acc 0.9177  val acc 0.9218
+  epoch  7  loss 0.2163  train acc 0.9209  val acc 0.9200
+  epoch  8  loss 0.2029  train acc 0.9259  val acc 0.9270
+  epoch  9  loss 0.1887  train acc 0.9315  val acc 0.9178
+  epoch 10  loss 0.1759  train acc 0.9351  val acc 0.9268
+  epoch 11  loss 0.1662  train acc 0.9375  val acc 0.9238
+  epoch 12  loss 0.1552  train acc 0.9423  val acc 0.9227
+  epoch 13  loss 0.1469  train acc 0.9450  val acc 0.9270
+  epoch 14  loss 0.1378  train acc 0.9477  val acc 0.9282
+  epoch 15  loss 0.1289  train acc 0.9508  val acc 0.9293
+   -> best validation accuracy 0.9293 (epoch 15)   test accuracy 0.9264   time 38.3 s
+[23/35] seed_r3_m1
+  epoch  1  loss 0.5962  train acc 0.7841  val acc 0.8638
+  epoch  2  loss 0.3891  train acc 0.8623  val acc 0.8890
+  epoch  3  loss 0.3337  train acc 0.8816  val acc 0.8995
+  epoch  4  loss 0.3027  train acc 0.8928  val acc 0.9078
+  epoch  5  loss 0.2787  train acc 0.8996  val acc 0.9045
+  epoch  6  loss 0.2605  train acc 0.9057  val acc 0.9150
+  epoch  7  loss 0.2408  train acc 0.9127  val acc 0.9203
+  epoch  8  loss 0.2240  train acc 0.9179  val acc 0.9203
+  epoch  9  loss 0.2103  train acc 0.9224  val acc 0.9220
+  epoch 10  loss 0.1980  train acc 0.9276  val acc 0.9252
+  epoch 11  loss 0.1897  train acc 0.9299  val acc 0.9243
+  epoch 12  loss 0.1780  train acc 0.9335  val acc 0.9222
+  epoch 13  loss 0.1678  train acc 0.9371  val acc 0.9297
+  epoch 14  loss 0.1608  train acc 0.9400  val acc 0.9260
+  epoch 15  loss 0.1502  train acc 0.9434  val acc 0.9273
+   -> best validation accuracy 0.9297 (epoch 13)   test accuracy 0.9195   time 39.7 s
+[24/35] seed_r3_m2
+  epoch  1  loss 0.5634  train acc 0.7998  val acc 0.8740
+  epoch  2  loss 0.3625  train acc 0.8715  val acc 0.8947
+  epoch  3  loss 0.3112  train acc 0.8889  val acc 0.8982
+  epoch  4  loss 0.2781  train acc 0.9009  val acc 0.9088
+  epoch  5  loss 0.2534  train acc 0.9079  val acc 0.9132
+  epoch  6  loss 0.2372  train acc 0.9138  val acc 0.9232
+  epoch  7  loss 0.2198  train acc 0.9199  val acc 0.9192
+  epoch  8  loss 0.2064  train acc 0.9237  val acc 0.9237
+  epoch  9  loss 0.1923  train acc 0.9286  val acc 0.9268
+  epoch 10  loss 0.1798  train acc 0.9339  val acc 0.9303
+  epoch 11  loss 0.1730  train acc 0.9366  val acc 0.9270
+  epoch 12  loss 0.1621  train acc 0.9388  val acc 0.9263
+  epoch 13  loss 0.1541  train acc 0.9425  val acc 0.9317
+  epoch 14  loss 0.1436  train acc 0.9457  val acc 0.9305
+  epoch 15  loss 0.1351  train acc 0.9490  val acc 0.9293
+   -> best validation accuracy 0.9317 (epoch 13)   test accuracy 0.9234   time 40.7 s
+[25/35] bootstrap_r3_m0
+  epoch  1  loss 0.5544  train acc 0.8011  val acc 0.8708
+  epoch  2  loss 0.3556  train acc 0.8736  val acc 0.8950
+  epoch  3  loss 0.3029  train acc 0.8905  val acc 0.9012
+  epoch  4  loss 0.2625  train acc 0.9032  val acc 0.9068
+  epoch  5  loss 0.2318  train acc 0.9152  val acc 0.9130
+  epoch  6  loss 0.2072  train acc 0.9244  val acc 0.9153
+  epoch  7  loss 0.1857  train acc 0.9314  val acc 0.9157
+  epoch  8  loss 0.1678  train acc 0.9396  val acc 0.9165
+  epoch  9  loss 0.1538  train acc 0.9437  val acc 0.9202
+  epoch 10  loss 0.1378  train acc 0.9491  val acc 0.9208
+  epoch 11  loss 0.1247  train acc 0.9547  val acc 0.9208
+  epoch 12  loss 0.1186  train acc 0.9561  val acc 0.9227
+  epoch 13  loss 0.1061  train acc 0.9598  val acc 0.9225
+  epoch 14  loss 0.1000  train acc 0.9632  val acc 0.9193
+  epoch 15  loss 0.0914  train acc 0.9648  val acc 0.9230
+   -> best validation accuracy 0.9230 (epoch 15)   test accuracy 0.9180   time 38.4 s
+[26/35] bootstrap_r3_m1
+  epoch  1  loss 0.5869  train acc 0.7891  val acc 0.8675
+  epoch  2  loss 0.3693  train acc 0.8672  val acc 0.8920
+  epoch  3  loss 0.3102  train acc 0.8892  val acc 0.8978
+  epoch  4  loss 0.2724  train acc 0.9021  val acc 0.9087
+  epoch  5  loss 0.2402  train acc 0.9118  val acc 0.9203
+  epoch  6  loss 0.2153  train acc 0.9206  val acc 0.9160
+  epoch  7  loss 0.1937  train acc 0.9287  val acc 0.9177
+  epoch  8  loss 0.1727  train acc 0.9362  val acc 0.9190
+  epoch  9  loss 0.1580  train acc 0.9407  val acc 0.9150
+  epoch 10  loss 0.1437  train acc 0.9458  val acc 0.9178
+  epoch 11  loss 0.1335  train acc 0.9505  val acc 0.9220
+  epoch 12  loss 0.1179  train acc 0.9564  val acc 0.9190
+  epoch 13  loss 0.1141  train acc 0.9579  val acc 0.9227
+  epoch 14  loss 0.1035  train acc 0.9621  val acc 0.9212
+  epoch 15  loss 0.0946  train acc 0.9650  val acc 0.9228
+   -> best validation accuracy 0.9228 (epoch 15)   test accuracy 0.9164   time 37.7 s
+[27/35] bootstrap_r3_m2
+  epoch  1  loss 0.5599  train acc 0.7998  val acc 0.8625
+  epoch  2  loss 0.3521  train acc 0.8735  val acc 0.8920
+  epoch  3  loss 0.2891  train acc 0.8957  val acc 0.9040
+  epoch  4  loss 0.2528  train acc 0.9089  val acc 0.9092
+  epoch  5  loss 0.2246  train acc 0.9185  val acc 0.9110
+  epoch  6  loss 0.2007  train acc 0.9271  val acc 0.9187
+  epoch  7  loss 0.1801  train acc 0.9335  val acc 0.9123
+  epoch  8  loss 0.1651  train acc 0.9398  val acc 0.9158
+  epoch  9  loss 0.1495  train acc 0.9446  val acc 0.9195
+  epoch 10  loss 0.1362  train acc 0.9503  val acc 0.9235
+  epoch 11  loss 0.1236  train acc 0.9549  val acc 0.9240
+  epoch 12  loss 0.1157  train acc 0.9582  val acc 0.9258
+  epoch 13  loss 0.1043  train acc 0.9617  val acc 0.9233
+  epoch 14  loss 0.0969  train acc 0.9637  val acc 0.9228
+  epoch 15  loss 0.0900  train acc 0.9662  val acc 0.9203
+   -> best validation accuracy 0.9258 (epoch 12)   test accuracy 0.9179   time 38.4 s
+[28/35] wide_single_r3_m0
+  epoch  1  loss 0.4929  train acc 0.8217  val acc 0.8823
+  epoch  2  loss 0.3119  train acc 0.8877  val acc 0.8968
+  epoch  3  loss 0.2663  train acc 0.9028  val acc 0.9093
+  epoch  4  loss 0.2350  train acc 0.9141  val acc 0.9130
+  epoch  5  loss 0.2133  train acc 0.9211  val acc 0.9262
+  epoch  6  loss 0.1900  train acc 0.9315  val acc 0.9293
+  epoch  7  loss 0.1741  train acc 0.9367  val acc 0.9267
+  epoch  8  loss 0.1596  train acc 0.9389  val acc 0.9317
+  epoch  9  loss 0.1448  train acc 0.9466  val acc 0.9242
+  epoch 10  loss 0.1325  train acc 0.9512  val acc 0.9317
+  epoch 11  loss 0.1207  train acc 0.9555  val acc 0.9322
+  epoch 12  loss 0.1085  train acc 0.9591  val acc 0.9305
+  epoch 13  loss 0.0998  train acc 0.9625  val acc 0.9307
+  epoch 14  loss 0.0919  train acc 0.9653  val acc 0.9342
+  epoch 15  loss 0.0832  train acc 0.9689  val acc 0.9320
+   -> best validation accuracy 0.9342 (epoch 14)   test accuracy 0.9273   time 46.4 s
+[29/35] seed_r4_m0
+  epoch  1  loss 0.6098  train acc 0.7802  val acc 0.8733
+  epoch  2  loss 0.3921  train acc 0.8601  val acc 0.8870
+  epoch  3  loss 0.3370  train acc 0.8790  val acc 0.8978
+  epoch  4  loss 0.3006  train acc 0.8930  val acc 0.9032
+  epoch  5  loss 0.2781  train acc 0.9010  val acc 0.9143
+  epoch  6  loss 0.2555  train acc 0.9084  val acc 0.9147
+  epoch  7  loss 0.2412  train acc 0.9124  val acc 0.9148
+  epoch  8  loss 0.2233  train acc 0.9189  val acc 0.9180
+  epoch  9  loss 0.2128  train acc 0.9211  val acc 0.9207
+  epoch 10  loss 0.2009  train acc 0.9256  val acc 0.9232
+  epoch 11  loss 0.1862  train acc 0.9315  val acc 0.9227
+  epoch 12  loss 0.1775  train acc 0.9338  val acc 0.9247
+  epoch 13  loss 0.1695  train acc 0.9361  val acc 0.9245
+  epoch 14  loss 0.1615  train acc 0.9385  val acc 0.9215
+  epoch 15  loss 0.1524  train acc 0.9421  val acc 0.9262
+   -> best validation accuracy 0.9262 (epoch 15)   test accuracy 0.9195   time 33.2 s
+[30/35] seed_r4_m1
+  epoch  1  loss 0.5724  train acc 0.7943  val acc 0.8750
+  epoch  2  loss 0.3769  train acc 0.8638  val acc 0.8928
+  epoch  3  loss 0.3255  train acc 0.8833  val acc 0.9013
+  epoch  4  loss 0.2928  train acc 0.8952  val acc 0.9110
+  epoch  5  loss 0.2671  train acc 0.9041  val acc 0.9190
+  epoch  6  loss 0.2509  train acc 0.9093  val acc 0.9157
+  epoch  7  loss 0.2335  train acc 0.9173  val acc 0.9178
+  epoch  8  loss 0.2180  train acc 0.9197  val acc 0.9257
+  epoch  9  loss 0.2052  train acc 0.9246  val acc 0.9238
+  epoch 10  loss 0.1906  train acc 0.9304  val acc 0.9270
+  epoch 11  loss 0.1810  train acc 0.9335  val acc 0.9245
+  epoch 12  loss 0.1697  train acc 0.9382  val acc 0.9248
+  epoch 13  loss 0.1583  train acc 0.9416  val acc 0.9282
+  epoch 14  loss 0.1524  train acc 0.9431  val acc 0.9250
+  epoch 15  loss 0.1425  train acc 0.9461  val acc 0.9267
+   -> best validation accuracy 0.9282 (epoch 13)   test accuracy 0.9156   time 38.7 s
+[31/35] seed_r4_m2
+  epoch  1  loss 0.6086  train acc 0.7822  val acc 0.8723
+  epoch  2  loss 0.3939  train acc 0.8612  val acc 0.8872
+  epoch  3  loss 0.3364  train acc 0.8796  val acc 0.8995
+  epoch  4  loss 0.3064  train acc 0.8899  val acc 0.9005
+  epoch  5  loss 0.2790  train acc 0.8976  val acc 0.9150
+  epoch  6  loss 0.2627  train acc 0.9051  val acc 0.9133
+  epoch  7  loss 0.2436  train acc 0.9119  val acc 0.9182
+  epoch  8  loss 0.2297  train acc 0.9168  val acc 0.9212
+  epoch  9  loss 0.2173  train acc 0.9199  val acc 0.9220
+  epoch 10  loss 0.2072  train acc 0.9240  val acc 0.9177
+  epoch 11  loss 0.1955  train acc 0.9266  val acc 0.9287
+  epoch 12  loss 0.1862  train acc 0.9306  val acc 0.9255
+  epoch 13  loss 0.1770  train acc 0.9339  val acc 0.9262
+  epoch 14  loss 0.1690  train acc 0.9368  val acc 0.9250
+  epoch 15  loss 0.1597  train acc 0.9401  val acc 0.9253
+   -> best validation accuracy 0.9287 (epoch 11)   test accuracy 0.9182   time 39.8 s
+[32/35] bootstrap_r4_m0
+  epoch  1  loss 0.5769  train acc 0.7939  val acc 0.8670
+  epoch  2  loss 0.3633  train acc 0.8691  val acc 0.8898
+  epoch  3  loss 0.3043  train acc 0.8901  val acc 0.8950
+  epoch  4  loss 0.2662  train acc 0.9034  val acc 0.9075
+  epoch  5  loss 0.2388  train acc 0.9123  val acc 0.9105
+  epoch  6  loss 0.2148  train acc 0.9223  val acc 0.9122
+  epoch  7  loss 0.1917  train acc 0.9313  val acc 0.9173
+  epoch  8  loss 0.1752  train acc 0.9365  val acc 0.9153
+  epoch  9  loss 0.1615  train acc 0.9410  val acc 0.9158
+  epoch 10  loss 0.1430  train acc 0.9475  val acc 0.9143
+  epoch 11  loss 0.1330  train acc 0.9522  val acc 0.9175
+  epoch 12  loss 0.1200  train acc 0.9545  val acc 0.9165
+  epoch 13  loss 0.1131  train acc 0.9575  val acc 0.9178
+  epoch 14  loss 0.1047  train acc 0.9616  val acc 0.9177
+  epoch 15  loss 0.0979  train acc 0.9627  val acc 0.9177
+   -> best validation accuracy 0.9178 (epoch 13)   test accuracy 0.9108   time 42.4 s
+[33/35] bootstrap_r4_m1
+  epoch  1  loss 0.5736  train acc 0.7936  val acc 0.8722
+  epoch  2  loss 0.3664  train acc 0.8669  val acc 0.8912
+  epoch  3  loss 0.3074  train acc 0.8880  val acc 0.9010
+  epoch  4  loss 0.2701  train acc 0.9021  val acc 0.9060
+  epoch  5  loss 0.2436  train acc 0.9113  val acc 0.9053
+  epoch  6  loss 0.2187  train acc 0.9201  val acc 0.9132
+  epoch  7  loss 0.1989  train acc 0.9269  val acc 0.9177
+  epoch  8  loss 0.1783  train acc 0.9332  val acc 0.9177
+  epoch  9  loss 0.1619  train acc 0.9397  val acc 0.9205
+  epoch 10  loss 0.1486  train acc 0.9447  val acc 0.9225
+  epoch 11  loss 0.1370  train acc 0.9485  val acc 0.9253
+  epoch 12  loss 0.1275  train acc 0.9521  val acc 0.9185
+  epoch 13  loss 0.1180  train acc 0.9565  val acc 0.9230
+  epoch 14  loss 0.1072  train acc 0.9593  val acc 0.9235
+  epoch 15  loss 0.1042  train acc 0.9613  val acc 0.9233
+   -> best validation accuracy 0.9253 (epoch 11)   test accuracy 0.9105   time 36.9 s
+[34/35] bootstrap_r4_m2
+  epoch  1  loss 0.5690  train acc 0.7964  val acc 0.8642
+  epoch  2  loss 0.3616  train acc 0.8699  val acc 0.8892
+  epoch  3  loss 0.3015  train acc 0.8905  val acc 0.9008
+  epoch  4  loss 0.2630  train acc 0.9047  val acc 0.9058
+  epoch  5  loss 0.2339  train acc 0.9163  val acc 0.9100
+  epoch  6  loss 0.2115  train acc 0.9220  val acc 0.9105
+  epoch  7  loss 0.1951  train acc 0.9286  val acc 0.9158
+  epoch  8  loss 0.1732  train acc 0.9369  val acc 0.9150
+  epoch  9  loss 0.1588  train acc 0.9411  val acc 0.9178
+  epoch 10  loss 0.1466  train acc 0.9454  val acc 0.9192
+  epoch 11  loss 0.1336  train acc 0.9507  val acc 0.9162
+  epoch 12  loss 0.1238  train acc 0.9548  val acc 0.9152
+  epoch 13  loss 0.1120  train acc 0.9579  val acc 0.9190
+  epoch 14  loss 0.1055  train acc 0.9607  val acc 0.9212
+  epoch 15  loss 0.1005  train acc 0.9629  val acc 0.9180
+   -> best validation accuracy 0.9212 (epoch 14)   test accuracy 0.9140   time 32.1 s
+[35/35] wide_single_r4_m0
+  epoch  1  loss 0.4967  train acc 0.8199  val acc 0.8862
+  epoch  2  loss 0.3139  train acc 0.8868  val acc 0.9003
+  epoch  3  loss 0.2663  train acc 0.9029  val acc 0.9065
+  epoch  4  loss 0.2354  train acc 0.9146  val acc 0.9153
+  epoch  5  loss 0.2100  train acc 0.9229  val acc 0.9190
+  epoch  6  loss 0.1907  train acc 0.9288  val acc 0.9245
+  epoch  7  loss 0.1735  train acc 0.9362  val acc 0.9248
+  epoch  8  loss 0.1562  train acc 0.9410  val acc 0.9275
+  epoch  9  loss 0.1440  train acc 0.9461  val acc 0.9312
+  epoch 10  loss 0.1292  train acc 0.9516  val acc 0.9337
+  epoch 11  loss 0.1197  train acc 0.9546  val acc 0.9328
+  epoch 12  loss 0.1080  train acc 0.9591  val acc 0.9298
+  epoch 13  loss 0.1002  train acc 0.9625  val acc 0.9257
+  epoch 14  loss 0.0925  train acc 0.9647  val acc 0.9307
+  epoch 15  loss 0.0875  train acc 0.9669  val acc 0.9320
+   -> best validation accuracy 0.9337 (epoch 10)   test accuracy 0.9214   time 39.1 s
+all runs finished
